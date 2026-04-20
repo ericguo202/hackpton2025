@@ -1,6 +1,4 @@
 # NeverHunger: Combatting Food Insecurity in Our Communities
-[Link](https://tfpdo.space/)
-
 ## Inspiration
 As of this writing, the ongoing federal government shutdown is affecting the food security of 42 million people - one-eighth of the American population. During this difficult time, charities and volunteers have pledged to step up to make sure everyone has a stable access to food in their communities. 
 
